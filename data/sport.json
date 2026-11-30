@@ -2,7 +2,7 @@
   {
     "sport": "Tennis",
     "time": "10:30",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-11-30",
     "startAt": "2026-11-30T10:30:00+01:00",
     "endAt": "2026-11-30T14:30:00+01:00",
@@ -13,7 +13,7 @@
   {
     "sport": "Foot",
     "time": "18:30",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-11-30",
     "startAt": "2026-11-30T18:30:00+01:00",
     "title": "Lecce – Atalanta Bergame",
@@ -23,7 +23,7 @@
   {
     "sport": "Foot",
     "time": "19:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-11-30",
     "startAt": "2026-11-30T19:00:00+01:00",
     "endAt": "2026-11-30T20:00:00+01:00",
@@ -34,7 +34,7 @@
   {
     "sport": "Foot",
     "time": "20:45",
-    "status": "Direct",
+    "status": "En cours",
     "date": "2026-11-30",
     "startAt": "2026-11-30T20:45:00+01:00",
     "title": "Cagliari – Milan AC",
@@ -44,7 +44,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "En cours",
     "date": "2026-11-30",
     "startAt": "2026-11-30T21:00:00+01:00",
     "title": "Espanyol Barcelone – Getafe",
