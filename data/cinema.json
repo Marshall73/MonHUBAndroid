@@ -4,7 +4,6 @@
     "title": "Astérix - Le Royaume de Nubie",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "times": [
-      "11:00",
       "14:00",
       "16:00",
       "17:50",
@@ -22,7 +21,6 @@
     "title": "Claude",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
     "times": [
-      "11:00",
       "14:00",
       "17:35",
       "19:35",
@@ -55,7 +53,6 @@
     "title": "Billie, à la croisée des mondes",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "times": [
-      "11:00",
       "14:00",
       "16:15",
       "18:30",
@@ -73,7 +70,6 @@
     "title": "Mon beau-père, ma belle-fille et moi",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
     "times": [
-      "11:00",
       "14:00",
       "16:10",
       "19:35",
@@ -124,7 +120,6 @@
     "title": "Hunger Games : Lever de soleil sur la moisson",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "times": [
-      "10:50",
       "14:00",
       "16:15",
       "21:00"
@@ -141,7 +136,6 @@
     "title": "Jupiter",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
     "times": [
-      "11:00",
       "14:00",
       "15:50",
       "19:15"
@@ -158,7 +152,6 @@
     "title": "Il faut brûler Maman",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
     "times": [
-      "11:00",
       "16:15",
       "17:55"
     ],
@@ -185,24 +178,11 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Moulin",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
-    "times": [
-      "18:50"
-    ],
-    "link": "https://lestoilesdulac.com/films/1000020311-moulin/",
-    "duration": "2h 14min",
-    "genre": "Drame, Historique",
-    "director": "László Nemes",
-    "cast": "Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
-    "synopsis": "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Karma",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
     "times": [
-      "11:00"
+      "18:20",
+      "20:40"
     ],
     "link": "https://lestoilesdulac.com/films/1000018384-karma/",
     "duration": "2h 20min",
@@ -210,19 +190,5 @@
     "director": "Guillaume Canet",
     "cast": "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
     "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Spider-Man: Brand New Day",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/cd/90/cd90255ae37ff659dab73bd1c422c9b5.jpg",
-    "times": [
-      "20:45"
-    ],
-    "link": "https://lestoilesdulac.com/films/276608-spider-man-brand-new-day/",
-    "duration": "2h 25min",
-    "genre": "Action, Aventure, Fantastique, Science fiction",
-    "director": "Destin Daniel Cretton",
-    "cast": "Tom Holland, Zendaya, Sadie Sink",
-    "synopsis": "C’est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d’avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu’il n’est peut-être pas en mesure de contrôler. Et pourtant, c’est cette mutation qui pourrait être sa seule chance de s’opposer à un adversaire terrifiant, capable d’agir sans jamais être repéré et prêt à s’attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l’a pas oublié…"
   }
 ]
