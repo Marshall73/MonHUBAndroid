@@ -2,7 +2,7 @@
   {
     "sport": "Foot",
     "time": "09:25",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T09:25:00+01:00",
     "endAt": "2026-12-05T09:55:00+01:00",
@@ -12,11 +12,11 @@
   },
   {
     "sport": "Foot",
-    "time": "11:45",
-    "status": "Direct",
+    "time": "11:44",
+    "status": "Terminé",
     "date": "2026-12-05",
-    "startAt": "2026-12-05T11:45:00+01:00",
-    "endAt": "2026-12-05T12:15:00+01:00",
+    "startAt": "2026-12-05T11:44:00+01:00",
+    "endAt": "2026-12-05T12:14:00+01:00",
     "title": "Epreuve de Trondheim",
     "competition": "Coupe du monde",
     "channel": "Eurosport 1"
@@ -24,7 +24,7 @@
   {
     "sport": "Foot",
     "time": "12:15",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T12:15:00+01:00",
     "endAt": "2026-12-05T13:00:00+01:00",
@@ -35,7 +35,7 @@
   {
     "sport": "Foot",
     "time": "13:25",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T13:25:00+01:00",
     "endAt": "2026-12-05T15:35:00+01:00",
@@ -46,7 +46,7 @@
   {
     "sport": "Foot",
     "time": "14:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T14:00:00+01:00",
     "title": "Racing Santander – Deportivo La Corogne",
@@ -56,7 +56,7 @@
   {
     "sport": "Rugby",
     "time": "14:20",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T14:20:00+01:00",
     "endAt": "2026-12-05T16:33:00+01:00",
@@ -67,7 +67,7 @@
   {
     "sport": "Foot",
     "time": "14:30",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T14:30:00+01:00",
     "endAt": "2026-12-05T15:15:00+01:00",
@@ -78,7 +78,7 @@
   {
     "sport": "Foot",
     "time": "15:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-05",
     "startAt": "2026-12-05T15:00:00+01:00",
     "title": "Monza – Como",
@@ -142,6 +142,17 @@
   },
   {
     "sport": "Foot",
+    "time": "15:26",
+    "status": "Terminé",
+    "date": "2026-12-05",
+    "startAt": "2026-12-05T15:26:00+01:00",
+    "endAt": "2026-12-05T16:01:00+01:00",
+    "title": "Epreuve de Trondheim",
+    "competition": "Coupe du monde",
+    "channel": "Eurosport 1"
+  },
+  {
+    "sport": "Foot",
     "time": "15:30",
     "status": "Direct",
     "date": "2026-12-05",
@@ -150,17 +161,6 @@
     "title": "Multiplex",
     "competition": "Bundesliga",
     "channel": "beIN SPORTS 2"
-  },
-  {
-    "sport": "Foot",
-    "time": "15:30",
-    "status": "Direct",
-    "date": "2026-12-05",
-    "startAt": "2026-12-05T15:30:00+01:00",
-    "endAt": "2026-12-05T16:05:00+01:00",
-    "title": "Epreuve de Trondheim",
-    "competition": "Coupe du monde",
-    "channel": "Eurosport 1"
   },
   {
     "sport": "Foot",
@@ -220,7 +220,7 @@
   {
     "sport": "Foot",
     "time": "16:15",
-    "status": "Direct",
+    "status": "En cours",
     "date": "2026-12-05",
     "startAt": "2026-12-05T16:15:00+01:00",
     "title": "Rayo Vallecano – Levante",
