@@ -71,7 +71,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
     "times": [
       "14:00",
-      "16:15",
+      "16:20",
       "19:35",
       "21:25"
     ],
@@ -104,6 +104,7 @@
     "title": "Camembert",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "times": [
+      "14:00",
       "15:50",
       "17:45"
     ],
@@ -180,8 +181,7 @@
     "title": "Karma",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
     "times": [
-      "18:30",
-      "20:40"
+      "18:45"
     ],
     "link": "https://lestoilesdulac.com/films/1000018384-karma/",
     "duration": "2h 20min",
@@ -189,5 +189,19 @@
     "director": "Guillaume Canet",
     "cast": "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
     "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Spider-Man: Brand New Day",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/cd/90/cd90255ae37ff659dab73bd1c422c9b5.jpg",
+    "times": [
+      "20:50"
+    ],
+    "link": "https://lestoilesdulac.com/films/276608-spider-man-brand-new-day/",
+    "duration": "2h 25min",
+    "genre": "Action, Aventure, Fantastique, Science fiction",
+    "director": "Destin Daniel Cretton",
+    "cast": "Tom Holland, Zendaya, Sadie Sink",
+    "synopsis": "C’est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d’avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu’il n’est peut-être pas en mesure de contrôler. Et pourtant, c’est cette mutation qui pourrait être sa seule chance de s’opposer à un adversaire terrifiant, capable d’agir sans jamais être repéré et prêt à s’attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l’a pas oublié…"
   }
 ]
