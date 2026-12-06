@@ -1,9 +1,38 @@
 [
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Le Chat chapeauté",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
+    "times": [
+      "14:00"
+    ],
+    "link": "https://lestoilesdulac.com/films/204864-le-chat-chapeaute/",
+    "duration": "1h 47min",
+    "genre": "Animation, Aventure, Comédie",
+    "director": "Alessandro Carloni, Erica Rivinoja",
+    "cast": "Ahmed Sylla, Xochitl Gomez, Matt Berry",
+    "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Le Pape en France, au cœur d'un voyage historique",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/5f/f5/5ff519af6bc0c26a8edae724584b4a2e.jpg",
+    "times": [
+      "17:55"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000054484-le-pape-en-france-au-coeur-dun-voyage-historique/",
+    "duration": "1h 15min",
+    "genre": "Documentaire",
+    "director": "Xavier de Lauzanne",
+    "cast": "",
+    "synopsis": "Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Astérix - Le Royaume de Nubie",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "times": [
+      "11:00",
       "14:00",
       "16:00",
       "17:50",
@@ -21,6 +50,7 @@
     "title": "Claude",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
     "times": [
+      "11:00",
       "14:00",
       "17:35",
       "19:35",
@@ -53,6 +83,7 @@
     "title": "Billie, à la croisée des mondes",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "times": [
+      "11:00",
       "14:00",
       "16:15",
       "18:30",
@@ -70,9 +101,10 @@
     "title": "Mon beau-père, ma belle-fille et moi",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
     "times": [
+      "11:00",
       "14:00",
-      "16:20",
-      "19:35",
+      "16:30",
+      "19:00",
       "21:25"
     ],
     "link": "https://lestoilesdulac.com/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/",
@@ -87,10 +119,9 @@
     "title": "Paper Tiger",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "times": [
-      "14:00",
       "17:00",
       "19:25",
-      "21:20"
+      "21:10"
     ],
     "link": "https://lestoilesdulac.com/films/1000014559-paper-tiger/",
     "duration": "1h 54min",
@@ -120,6 +151,7 @@
     "title": "Hunger Games : Lever de soleil sur la moisson",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "times": [
+      "10:50",
       "14:00",
       "16:15",
       "21:00"
@@ -136,6 +168,7 @@
     "title": "Jupiter",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
     "times": [
+      "11:00",
       "14:00",
       "15:50",
       "19:15"
@@ -152,8 +185,9 @@
     "title": "Il faut brûler Maman",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
     "times": [
+      "11:00",
       "16:15",
-      "17:55"
+      "19:30"
     ],
     "link": "https://lestoilesdulac.com/films/1000039483-il-faut-bruler-maman/",
     "duration": "1h 21min",
@@ -167,7 +201,7 @@
     "title": "Scrooge",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
     "times": [
-      "21:40"
+      "21:10"
     ],
     "link": "https://lestoilesdulac.com/films/1000034007-scrooge/",
     "duration": "1h 56min",
@@ -181,7 +215,7 @@
     "title": "Karma",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
     "times": [
-      "18:45"
+      "11:00"
     ],
     "link": "https://lestoilesdulac.com/films/1000018384-karma/",
     "duration": "2h 20min",
@@ -195,7 +229,7 @@
     "title": "Spider-Man: Brand New Day",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/cd/90/cd90255ae37ff659dab73bd1c422c9b5.jpg",
     "times": [
-      "20:50"
+      "20:40"
     ],
     "link": "https://lestoilesdulac.com/films/276608-spider-man-brand-new-day/",
     "duration": "2h 25min",
