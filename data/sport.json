@@ -1,43 +1,101 @@
 [
   {
     "sport": "Foot",
-    "time": "13:52",
-    "status": "Terminé",
-    "date": "2026-12-07",
-    "startAt": "2026-12-07T13:52:00+01:00",
-    "endAt": "2026-12-07T16:00:00+01:00",
-    "title": "Japon jeunes – France espoirs",
-    "competition": "Coupe du monde U17",
-    "channel": "L'Equipe"
+    "time": "18:40",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T18:40:00+01:00",
+    "endAt": "2026-12-08T20:40:00+01:00",
+    "title": "Villarreal – Sabah FK",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 2"
   },
   {
     "sport": "Foot",
-    "time": "18:30",
-    "status": "Terminé",
-    "date": "2026-12-07",
-    "startAt": "2026-12-07T18:30:00+01:00",
-    "title": "Venezia – Sassuolo",
-    "competition": "Serie A",
-    "channel": "DAZN"
+    "time": "18:45",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T18:45:00+01:00",
+    "endAt": "2026-12-08T20:50:00+01:00",
+    "title": "Viking FK – Feyenoord Rotterdam",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Sport"
   },
   {
     "sport": "Foot",
-    "time": "20:45",
-    "status": "En cours",
-    "date": "2026-12-07",
-    "startAt": "2026-12-07T20:45:00+01:00",
-    "title": "Fiorentina – Cagliari",
-    "competition": "Serie A",
-    "channel": "DAZN"
+    "time": "20:55",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T20:55:00+01:00",
+    "endAt": "2026-12-08T22:56:00+01:00",
+    "title": "Aston Villa – PSG",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Foot"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:55",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T20:55:00+01:00",
+    "endAt": "2026-12-08T22:55:00+01:00",
+    "title": "Bayern Munich – Slavia Prague",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 2"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:55",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T20:55:00+01:00",
+    "endAt": "2026-12-08T22:55:00+01:00",
+    "title": "Manchester United – Leipzig",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 4"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:55",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T20:55:00+01:00",
+    "endAt": "2026-12-08T22:55:00+01:00",
+    "title": "AS Roma – Sporting Club Portugal",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 5"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:55",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T20:55:00+01:00",
+    "endAt": "2026-12-08T22:55:00+01:00",
+    "title": "AEK Athènes – Galatasaray",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 6"
   },
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "En cours",
-    "date": "2026-12-07",
-    "startAt": "2026-12-07T21:00:00+01:00",
-    "title": "FC Séville – Malaga",
-    "competition": "La Liga",
-    "channel": "DAZN"
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T21:00:00+01:00",
+    "endAt": "2026-12-08T23:02:00+01:00",
+    "title": "Multiplex",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Sport 360"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T21:00:00+01:00",
+    "endAt": "2026-12-08T23:01:00+01:00",
+    "title": "FC Barcelone – Manchester City",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Sport"
   }
 ]
