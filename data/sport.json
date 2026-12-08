@@ -16,7 +16,7 @@
     "status": "Direct",
     "date": "2026-12-08",
     "startAt": "2026-12-08T18:45:00+01:00",
-    "endAt": "2026-12-08T20:50:00+01:00",
+    "endAt": "2026-12-08T20:51:00+01:00",
     "title": "Viking FK – Feyenoord Rotterdam",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Sport"
@@ -27,7 +27,7 @@
     "status": "Direct",
     "date": "2026-12-08",
     "startAt": "2026-12-08T20:55:00+01:00",
-    "endAt": "2026-12-08T22:56:00+01:00",
+    "endAt": "2026-12-08T22:57:00+01:00",
     "title": "Aston Villa – PSG",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Foot"
@@ -45,44 +45,11 @@
   },
   {
     "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-08",
-    "startAt": "2026-12-08T20:55:00+01:00",
-    "endAt": "2026-12-08T22:55:00+01:00",
-    "title": "Manchester United – Leipzig",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 4"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-08",
-    "startAt": "2026-12-08T20:55:00+01:00",
-    "endAt": "2026-12-08T22:55:00+01:00",
-    "title": "AS Roma – Sporting Club Portugal",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 5"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-08",
-    "startAt": "2026-12-08T20:55:00+01:00",
-    "endAt": "2026-12-08T22:55:00+01:00",
-    "title": "AEK Athènes – Galatasaray",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 6"
-  },
-  {
-    "sport": "Foot",
     "time": "21:00",
     "status": "Direct",
     "date": "2026-12-08",
     "startAt": "2026-12-08T21:00:00+01:00",
-    "endAt": "2026-12-08T23:02:00+01:00",
+    "endAt": "2026-12-08T22:59:00+01:00",
     "title": "Multiplex",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Sport 360"
@@ -93,9 +60,42 @@
     "status": "Direct",
     "date": "2026-12-08",
     "startAt": "2026-12-08T21:00:00+01:00",
-    "endAt": "2026-12-08T23:01:00+01:00",
+    "endAt": "2026-12-08T23:03:00+01:00",
     "title": "FC Barcelone – Manchester City",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Sport"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T21:00:00+01:00",
+    "endAt": "2026-12-08T23:00:00+01:00",
+    "title": "Manchester United – Leipzig",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 4"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T21:00:00+01:00",
+    "endAt": "2026-12-08T23:00:00+01:00",
+    "title": "AS Roma – Sporting Club Portugal",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 5"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-08",
+    "startAt": "2026-12-08T21:00:00+01:00",
+    "endAt": "2026-12-08T23:00:00+01:00",
+    "title": "AEK Athènes – Galatasaray",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 6"
   }
 ]
