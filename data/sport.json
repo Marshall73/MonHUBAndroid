@@ -5,7 +5,7 @@
     "status": "Direct",
     "date": "2026-12-09",
     "startAt": "2026-12-09T11:00:00+01:00",
-    "endAt": "2026-12-09T15:00:00+01:00",
+    "endAt": "2026-12-09T14:30:00+01:00",
     "title": "Tennis de table WTT Finals 2026",
     "competition": "Tennis",
     "channel": "L'Equipe"
@@ -16,7 +16,7 @@
     "status": "Direct",
     "date": "2026-12-09",
     "startAt": "2026-12-09T18:40:00+01:00",
-    "endAt": "2026-12-09T20:45:00+01:00",
+    "endAt": "2026-12-09T20:44:00+01:00",
     "title": "Betis Séville – Como",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Foot"
@@ -27,7 +27,7 @@
     "status": "Direct",
     "date": "2026-12-09",
     "startAt": "2026-12-09T18:45:00+01:00",
-    "endAt": "2026-12-09T20:50:00+01:00",
+    "endAt": "2026-12-09T20:51:00+01:00",
     "title": "Slovan Bratislava – Chakhtar Donetsk",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Sport"
@@ -39,7 +39,7 @@
     "date": "2026-12-09",
     "startAt": "2026-12-09T19:30:00+01:00",
     "endAt": "2026-12-09T21:30:00+01:00",
-    "title": "Tennis Next Gen ATP Finals 2026",
+    "title": "Next Gen ATP Finals",
     "competition": "Next Gen ATP",
     "channel": "Eurosport 2"
   },
@@ -55,47 +55,14 @@
   },
   {
     "sport": "Foot",
-    "time": "20:55",
+    "time": "20:54",
     "status": "Direct",
     "date": "2026-12-09",
-    "startAt": "2026-12-09T20:55:00+01:00",
-    "endAt": "2026-12-09T22:55:00+01:00",
-    "title": "Borussia Dortmund – Inter Milan",
+    "startAt": "2026-12-09T20:54:00+01:00",
+    "endAt": "2026-12-09T22:57:00+01:00",
+    "title": "Stuttgart – Lille",
     "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 4"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-09",
-    "startAt": "2026-12-09T20:55:00+01:00",
-    "endAt": "2026-12-09T22:55:00+01:00",
-    "title": "Liverpool – FC Porto",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 5"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-09",
-    "startAt": "2026-12-09T20:55:00+01:00",
-    "endAt": "2026-12-09T22:55:00+01:00",
-    "title": "PSV Eindhoven – Atlético Madrid",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 6"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-09",
-    "startAt": "2026-12-09T20:55:00+01:00",
-    "endAt": "2026-12-09T22:55:00+01:00",
-    "title": "LASK Linz – Fenerbahçe",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Live 7"
+    "channel": "Canal+ Foot"
   },
   {
     "sport": "Foot",
@@ -103,7 +70,7 @@
     "status": "Direct",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
-    "endAt": "2026-12-09T22:56:00+01:00",
+    "endAt": "2026-12-09T22:57:00+01:00",
     "title": "Arsenal – Real Madrid",
     "competition": "Ligue des Champions",
     "channel": "Canal+"
@@ -114,21 +81,10 @@
     "status": "Direct",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
-    "endAt": "2026-12-09T23:02:00+01:00",
+    "endAt": "2026-12-09T22:59:00+01:00",
     "title": "Multiplex",
     "competition": "Ligue des Champions",
     "channel": "Canal+ Sport 360"
-  },
-  {
-    "sport": "Foot",
-    "time": "21:00",
-    "status": "Direct",
-    "date": "2026-12-09",
-    "startAt": "2026-12-09T21:00:00+01:00",
-    "endAt": "2026-12-09T22:56:00+01:00",
-    "title": "Stuttgart – Lille",
-    "competition": "Ligue des Champions",
-    "channel": "Canal+ Foot"
   },
   {
     "sport": "Foot",
@@ -142,13 +98,57 @@
     "channel": "Canal+ Sport"
   },
   {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-09",
+    "startAt": "2026-12-09T21:00:00+01:00",
+    "endAt": "2026-12-09T23:00:00+01:00",
+    "title": "Borussia Dortmund – Inter Milan",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 4"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-09",
+    "startAt": "2026-12-09T21:00:00+01:00",
+    "endAt": "2026-12-09T23:00:00+01:00",
+    "title": "Liverpool – FC Porto",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 5"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-09",
+    "startAt": "2026-12-09T21:00:00+01:00",
+    "endAt": "2026-12-09T23:00:00+01:00",
+    "title": "PSV Eindhoven – Atlético Madrid",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 6"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:00",
+    "status": "Direct",
+    "date": "2026-12-09",
+    "startAt": "2026-12-09T21:00:00+01:00",
+    "endAt": "2026-12-09T23:00:00+01:00",
+    "title": "LASK Linz – Fenerbahçe",
+    "competition": "Ligue des Champions",
+    "channel": "Canal+ Live 7"
+  },
+  {
     "sport": "Tennis",
     "time": "21:30",
     "status": "Direct",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:30:00+01:00",
     "endAt": "2026-12-09T23:30:00+01:00",
-    "title": "Tennis Next Gen ATP Finals 2026",
+    "title": "Next Gen ATP Finals",
     "competition": "Next Gen ATP",
     "channel": "Eurosport 2"
   }
