@@ -2,7 +2,7 @@
   {
     "sport": "Tennis",
     "time": "11:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T11:00:00+01:00",
     "endAt": "2026-12-09T14:30:00+01:00",
@@ -13,7 +13,7 @@
   {
     "sport": "Foot",
     "time": "18:40",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T18:40:00+01:00",
     "endAt": "2026-12-09T20:44:00+01:00",
@@ -24,7 +24,7 @@
   {
     "sport": "Foot",
     "time": "18:45",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T18:45:00+01:00",
     "endAt": "2026-12-09T20:51:00+01:00",
@@ -35,7 +35,7 @@
   {
     "sport": "Tennis",
     "time": "19:30",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T19:30:00+01:00",
     "endAt": "2026-12-09T21:30:00+01:00",
@@ -46,7 +46,7 @@
   {
     "sport": "Foot",
     "time": "20:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T20:00:00+01:00",
     "title": "Rayo Vallecano – Athletic Bilbao",
@@ -56,7 +56,7 @@
   {
     "sport": "Foot",
     "time": "20:54",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T20:54:00+01:00",
     "endAt": "2026-12-09T22:57:00+01:00",
@@ -67,7 +67,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T22:57:00+01:00",
@@ -78,7 +78,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T22:59:00+01:00",
@@ -89,7 +89,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T23:02:00+01:00",
@@ -100,7 +100,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T23:00:00+01:00",
@@ -111,7 +111,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T23:00:00+01:00",
@@ -122,7 +122,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T23:00:00+01:00",
@@ -133,7 +133,7 @@
   {
     "sport": "Foot",
     "time": "21:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-09",
     "startAt": "2026-12-09T21:00:00+01:00",
     "endAt": "2026-12-09T23:00:00+01:00",
