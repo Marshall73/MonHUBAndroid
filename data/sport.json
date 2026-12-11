@@ -77,48 +77,48 @@
     "channel": "Canal+ Live 2"
   },
   {
-    "sport": "Rugby",
-    "time": "19:25",
-    "status": "Direct",
-    "date": "2026-12-11",
-    "startAt": "2026-12-11T19:25:00+01:00",
-    "endAt": "2026-12-11T21:25:00+01:00",
-    "title": "Nissa rugby – Oyonnax",
-    "competition": "Pro D2",
-    "channel": "Canal+ Live 4"
-  },
-  {
-    "sport": "Rugby",
-    "time": "19:25",
-    "status": "Direct",
-    "date": "2026-12-11",
-    "startAt": "2026-12-11T19:25:00+01:00",
-    "endAt": "2026-12-11T21:25:00+01:00",
-    "title": "Soyaux-Angoulême – Béziers",
-    "competition": "Pro D2",
-    "channel": "Canal+ Live 5"
-  },
-  {
-    "sport": "Rugby",
-    "time": "19:25",
-    "status": "Direct",
-    "date": "2026-12-11",
-    "startAt": "2026-12-11T19:25:00+01:00",
-    "endAt": "2026-12-11T21:25:00+01:00",
-    "title": "Valence-Romans – Narbonne",
-    "competition": "Pro D2",
-    "channel": "Canal+ Live 6"
-  },
-  {
     "sport": "Tennis",
     "time": "19:30",
     "status": "Direct",
     "date": "2026-12-11",
     "startAt": "2026-12-11T19:30:00+01:00",
     "endAt": "2026-12-11T21:30:00+01:00",
-    "title": "Next Gen ATP Finals",
+    "title": "Tennis Next Gen ATP Finals 2026",
     "competition": "Next Gen ATP",
     "channel": "Eurosport 2"
+  },
+  {
+    "sport": "Rugby",
+    "time": "19:30",
+    "status": "Direct",
+    "date": "2026-12-11",
+    "startAt": "2026-12-11T19:30:00+01:00",
+    "endAt": "2026-12-11T21:30:00+01:00",
+    "title": "Nissa rugby – Oyonnax",
+    "competition": "Pro D2",
+    "channel": "Canal+ Live 4"
+  },
+  {
+    "sport": "Rugby",
+    "time": "19:30",
+    "status": "Direct",
+    "date": "2026-12-11",
+    "startAt": "2026-12-11T19:30:00+01:00",
+    "endAt": "2026-12-11T21:30:00+01:00",
+    "title": "Soyaux-Angoulême – Béziers",
+    "competition": "Pro D2",
+    "channel": "Canal+ Live 5"
+  },
+  {
+    "sport": "Rugby",
+    "time": "19:30",
+    "status": "Direct",
+    "date": "2026-12-11",
+    "startAt": "2026-12-11T19:30:00+01:00",
+    "endAt": "2026-12-11T21:30:00+01:00",
+    "title": "Valence-Romans – Narbonne",
+    "competition": "Pro D2",
+    "channel": "Canal+ Live 6"
   },
   {
     "sport": "Foot",
@@ -154,6 +154,17 @@
   },
   {
     "sport": "Rugby",
+    "time": "20:54",
+    "status": "Direct",
+    "date": "2026-12-11",
+    "startAt": "2026-12-11T20:54:00+01:00",
+    "endAt": "2026-12-11T23:00:00+01:00",
+    "title": "Glasgow Warriors – Pau",
+    "competition": "Champions Cup",
+    "channel": "beIN SPORTS MAX 10"
+  },
+  {
+    "sport": "Rugby",
     "time": "20:55",
     "status": "Direct",
     "date": "2026-12-11",
@@ -183,17 +194,6 @@
     "endAt": "2026-12-11T23:00:00+01:00",
     "title": "Stade Français – Northampton Saints",
     "competition": "Champions Cup",
-    "channel": "beIN SPORTS 1"
-  },
-  {
-    "sport": "Rugby",
-    "time": "21:00",
-    "status": "Direct",
-    "date": "2026-12-11",
-    "startAt": "2026-12-11T21:00:00+01:00",
-    "endAt": "2026-12-11T23:00:00+01:00",
-    "title": "Glasgow Warriors – Pau",
-    "competition": "Champions Cup",
     "channel": "beIN SPORTS 3"
   },
   {
@@ -213,7 +213,7 @@
     "date": "2026-12-11",
     "startAt": "2026-12-11T21:30:00+01:00",
     "endAt": "2026-12-11T23:30:00+01:00",
-    "title": "Next Gen ATP Finals",
+    "title": "Tennis Next Gen ATP Finals 2026",
     "competition": "Next Gen ATP",
     "channel": "Eurosport 2"
   },
@@ -223,7 +223,7 @@
     "status": "Direct",
     "date": "2026-12-11",
     "startAt": "2026-12-11T22:16:00+01:00",
-    "endAt": "2026-12-12T00:04:00+01:00",
+    "endAt": "2026-12-12T00:05:00+01:00",
     "title": "MMA ARES Fighting Championship 2026",
     "competition": "ARES Fighting Championship",
     "channel": "Canal+ Sport 360"
