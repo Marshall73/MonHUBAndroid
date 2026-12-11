@@ -1,6 +1,20 @@
 [
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "I Play Rocky",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+    "times": [
+      "21:15"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000002678-i-play-rocky/",
+    "duration": "2h 8min",
+    "genre": "Biopic",
+    "director": "Peter Farrelly",
+    "cast": "Anthony Ippolito, Matt Dillon, AnnaSophia Robb",
+    "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa. Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Changer l'eau des fleurs",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "times": [
@@ -22,8 +36,8 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
     "times": [
       "14:00",
-      "17:00",
-      "17:35"
+      "16:30",
+      "17:50"
     ],
     "link": "https://lestoilesdulac.com/films/204864-le-chat-chapeaute/",
     "duration": "1h 47min",
@@ -34,15 +48,15 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Wildwood la prophétie de la forêt",
+    "title": "Wildwood : La Prophétie de la forêt",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "times": [
       "14:00",
-      "16:10",
-      "18:40"
+      "16:05",
+      "17:35"
     ],
     "link": "https://lestoilesdulac.com/films/296439-wildwood-la-prophetie-de-la-foret/",
-    "duration": "2h 11min",
+    "duration": "2h 12min",
     "genre": "Animation, Aventure, Fantastique, Famille",
     "director": "Travis Knight",
     "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali",
@@ -72,7 +86,7 @@
     "times": [
       "14:00",
       "15:50",
-      "21:15"
+      "20:05"
     ],
     "link": "https://lestoilesdulac.com/films/1000038378-claude/",
     "duration": "1h 30min",
@@ -97,13 +111,27 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "La Nuit du Trail",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/dd/f5/ddf50bf679f2f4c11ede0d8d94aa0cdc.jpg",
+    "times": [
+      "20:30"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000054620-la-nuit-du-trail/",
+    "duration": "2h 57min",
+    "genre": "Documentaire",
+    "director": "Alexis Berg, Paul Mellor, Luke Jarmey",
+    "cast": "",
+    "synopsis": "La Nuit du Trail, c’est l’événement qui rassemble les passionnés de sport et de trail, au cinéma, autour des plus beaux documentaires de trail du moment. À travers les yeux d’athlètes tels que Mathieu Blanchard, de Ben Dhiman, ou d’athlètes amateurs, découvre 4 histoires de sport et d’aventure hors du temps. Une expérience unique, qui rassemble. Partagez une soirée riche en émotions avec vos proches et voyagez aux quatre coins du monde pour découvrir des histoires de sport extraordinaires."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Billie, à la croisée des mondes",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "times": [
       "14:00",
-      "16:30",
+      "17:00",
       "19:10",
-      "21:10"
+      "21:15"
     ],
     "link": "https://lestoilesdulac.com/films/312529-billie-a-la-croisee-des-mondes/",
     "duration": "1h 46min",
@@ -117,8 +145,8 @@
     "title": "Mon beau-père, ma belle-fille et moi",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
     "times": [
-      "19:45",
-      "21:10"
+      "20:00",
+      "21:25"
     ],
     "link": "https://lestoilesdulac.com/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/",
     "duration": "1h 46min",
@@ -132,8 +160,8 @@
     "title": "Paper Tiger",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
     "times": [
-      "16:40",
-      "19:00"
+      "14:00",
+      "19:10"
     ],
     "link": "https://lestoilesdulac.com/films/1000014559-paper-tiger/",
     "duration": "1h 54min",
@@ -147,7 +175,7 @@
     "title": "Camembert",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
     "times": [
-      "19:15"
+      "18:40"
     ],
     "link": "https://lestoilesdulac.com/films/316136-camembert/",
     "duration": "1h 31min",
@@ -177,7 +205,7 @@
     "title": "Jupiter",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
     "times": [
-      "18:45"
+      "18:35"
     ],
     "link": "https://lestoilesdulac.com/films/1000022995-jupiter/",
     "duration": "1h 27min",
@@ -191,7 +219,8 @@
     "title": "Il faut brûler Maman",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
     "times": [
-      "21:15"
+      "16:10",
+      "22:05"
     ],
     "link": "https://lestoilesdulac.com/films/1000039483-il-faut-bruler-maman/",
     "duration": "1h 21min",
@@ -199,20 +228,5 @@
     "director": "Albert Dupontel",
     "cast": "Louise Coldefy, Julia Piaton, Artus",
     "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Karma",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
-    "times": [
-      "14:00",
-      "21:10"
-    ],
-    "link": "https://lestoilesdulac.com/films/1000018384-karma/",
-    "duration": "2h 20min",
-    "genre": "Thriller, Drame",
-    "director": "Guillaume Canet",
-    "cast": "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
-    "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
   }
 ]
