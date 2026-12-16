@@ -124,6 +124,10 @@ export function useFeedHistory<T>(items: T[], getKey: (item: T) => string, stora
     return !!(history?.read.has(key) || archived?.has(key));
   }
 
+  function markAllSeen() {
+    update(items.map(getKey), 'read');
+  }
+
   function onScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
     scrollOffset.current = Math.max(0, event.nativeEvent.contentOffset.y);
   }
@@ -149,8 +153,10 @@ export function useFeedHistory<T>(items: T[], getKey: (item: T) => string, stora
     canMark: history !== null,
     isSeen,
     markSeen: (item: T) => update([getKey(item)], 'read'),
+    markAllSeen,
     toggleSeen: (item: T) => update([getKey(item)], isSeen(item) ? 'unread' : 'read'),
     hasSeen: items.some((item) => history?.read.has(getKey(item))),
+    hasUnread: items.some((item) => !isSeen(item)),
     hasArchived: items.some((item) => archived?.has(getKey(item))),
     showArchived,
     hideArchived,

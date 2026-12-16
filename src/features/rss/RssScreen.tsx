@@ -181,7 +181,10 @@ export default function RssScreen() {
             </ScrollView>
           )}
           {active.length > 0 && (
-            <FeedHistoryActions history={history} clearLabel="Effacer les lus" reduceMotion={reduceMotion} />
+            <FeedHistoryActions
+              history={history} clearLabel="Effacer les lus" markAllLabel="Marquer tous comme lus"
+              reduceMotion={reduceMotion}
+            />
           )}
         </View>
 

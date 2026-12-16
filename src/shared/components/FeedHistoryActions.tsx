@@ -5,17 +5,30 @@ import palette from '../../theme.json';
 import type { useFeedHistory } from '../hooks/useFeedHistory';
 
 type HistoryActions = Pick<ReturnType<typeof useFeedHistory>,
-  'hasSeen' | 'hasArchived' | 'showArchived' | 'clearSeen' | 'toggleArchived' | 'scrollToTop' | 'error' | 'retry'>;
+  'hasSeen' | 'hasUnread' | 'hasArchived' | 'showArchived' | 'canMark' | 'markAllSeen' | 'clearSeen' | 'toggleArchived' | 'scrollToTop' | 'error' | 'retry'>;
 
-export function FeedHistoryActions({ history, clearLabel, reduceMotion }: {
+export function FeedHistoryActions({ history, clearLabel, markAllLabel, reduceMotion }: {
   history: HistoryActions;
   clearLabel: string;
+  markAllLabel?: string;
   reduceMotion: boolean;
 }) {
   return (
     <View className="mt-2 gap-2">
       <View className="flex-row items-start justify-between gap-2">
         <View className="flex-1 flex-row flex-wrap gap-2">
+          {markAllLabel !== undefined && (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={markAllLabel}
+              disabled={!history.canMark || !history.hasUnread}
+              onPress={history.markAllSeen}
+              className="min-h-11 flex-row items-center gap-2 rounded-lg border border-transparent bg-selection px-3 active:bg-pressed disabled:opacity-50 focus:border-ink web:focus-visible:border-ink"
+            >
+              <Ionicons name="checkmark-done-outline" size={18} color={palette.accent} />
+              <Text className="text-sm font-semibold text-accent">{markAllLabel}</Text>
+            </Pressable>
+          )}
           <Pressable
             accessibilityRole="button"
             disabled={!history.hasSeen}
