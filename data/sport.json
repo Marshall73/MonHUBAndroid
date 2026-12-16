@@ -1,54 +1,13 @@
 [
   {
     "sport": "Foot",
-    "time": "18:30",
+    "time": "20:50",
     "status": "Direct",
-    "date": "2026-12-14",
-    "startAt": "2026-12-14T18:30:00+01:00",
-    "title": "Atalanta Bergame – Genoa",
-    "competition": "Serie A",
-    "channel": "DAZN"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:45",
-    "status": "Direct",
-    "date": "2026-12-14",
-    "startAt": "2026-12-14T20:45:00+01:00",
-    "title": "Juventus Turin – Monza",
-    "competition": "Serie A",
-    "channel": "DAZN"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-14",
-    "startAt": "2026-12-14T20:55:00+01:00",
-    "endAt": "2026-12-14T23:00:00+01:00",
-    "title": "Hull City – Tottenham",
-    "competition": "Premier League",
-    "channel": "Canal+ Foot"
-  },
-  {
-    "sport": "Foot",
-    "time": "21:00",
-    "status": "Direct",
-    "date": "2026-12-14",
-    "startAt": "2026-12-14T21:00:00+01:00",
-    "title": "Espanyol Barcelone – Celta Vigo",
-    "competition": "La Liga",
-    "channel": "DAZN"
-  },
-  {
-    "sport": "Foot",
-    "time": "21:15",
-    "status": "Direct",
-    "date": "2026-12-14",
-    "startAt": "2026-12-14T21:15:00+01:00",
-    "endAt": "2026-12-14T23:15:00+01:00",
-    "title": "Benfica Lisbonne – Sporting Braga",
-    "competition": "Liga Portugal",
-    "channel": "beIN SPORTS 2"
+    "date": "2026-12-16",
+    "startAt": "2026-12-16T20:50:00+01:00",
+    "endAt": "2026-12-16T23:10:00+01:00",
+    "title": "Lyon féminine – Häcken féminine",
+    "competition": "Ligue des champions féminine",
+    "channel": "L'Equipe"
   }
 ]
