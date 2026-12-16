@@ -177,7 +177,10 @@ export default function TrailersScreen() {
             ))}
           </ScrollView>
           {!!sources?.length && (
-            <FeedHistoryActions history={history} clearLabel="Effacer les vues" reduceMotion={reduceMotion} />
+            <FeedHistoryActions
+              history={history} clearLabel="Effacer les vues" markAllLabel="Marquer tous comme vus"
+              reduceMotion={reduceMotion}
+            />
           )}
         </View>
 

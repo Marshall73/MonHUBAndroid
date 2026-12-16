@@ -1,7 +1,7 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { MotiView } from 'moti';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { FlatList, Pressable, RefreshControl, ScrollView, Text, View } from 'react-native';
+import { FlatList, Image, Pressable, RefreshControl, ScrollView, Text, View } from 'react-native';
 import { useReducedMotion } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -27,6 +27,8 @@ function ArticleCard({ article, index, read, reduceMotion, onOpen, onToggleRead 
   onToggleRead?: () => void;
 }) {
   const timing = { type: 'timing' as const, duration: reduceMotion ? 0 : 160 };
+  const [imageFailed, setImageFailed] = useState(false);
+  const image = imageFailed ? null : article.image;
 
   return (
     <MotiView
@@ -35,33 +37,51 @@ function ArticleCard({ article, index, read, reduceMotion, onOpen, onToggleRead 
       transition={{ opacity: timing }}
       delay={reduceMotion ? 0 : Math.min(index, 3) * 12}
     >
-      <View className="mb-3 flex-row items-start rounded-xl border border-line bg-surface pr-2">
-        <Pressable
-          accessibilityRole="button"
-          accessibilityHint="Ouvre l’article dans le lecteur"
-          onPress={onOpen}
-          className="focus:border-ink web:focus-visible:border-ink flex-1 gap-2 rounded-xl border border-transparent p-4 active:bg-raised"
-        >
-          <Text className={`text-item-title font-semibold ${read ? 'text-copy' : 'text-ink'}`}>{article.title}</Text>
-          <View className="flex-row flex-wrap items-center gap-x-3 gap-y-1">
-            <Text className="text-sm font-medium text-copy">{article.feed.name}</Text>
-            <Text className="text-xs text-muted">{relativeDate(article.timestamp)}</Text>
-            {read && <Text className="text-xs font-medium text-success">Lu</Text>}
-          </View>
-          {article.summary !== '' && (
-            <Text className="text-sm leading-5 text-copy" numberOfLines={2}>{article.summary}</Text>
-          )}
-        </Pressable>
-        {onToggleRead && (
+      <View className="flex-row items-start gap-3 border-b border-line py-4">
+        {image !== null && (
+          <Image
+            source={{ uri: image }}
+            resizeMode="cover"
+            accessibilityIgnoresInvertColors
+            onError={() => setImageFailed(true)}
+            className="h-20 w-20 shrink-0 rounded-xl bg-raised"
+          />
+        )}
+        <View className="flex-1">
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={read ? `Marquer « ${article.title} » comme non lu` : `Marquer « ${article.title} » comme lu`}
-            onPress={onToggleRead}
-            className="mt-2 h-11 w-11 items-center justify-center rounded-lg border border-transparent active:bg-pressed focus:border-ink web:focus-visible:border-ink"
+            accessibilityHint="Ouvre l’article dans le lecteur"
+            onPress={onOpen}
+            className="rounded-lg border border-transparent focus:border-ink web:focus-visible:border-ink active:opacity-80"
           >
-            <Ionicons name={read ? 'checkmark-circle' : 'checkmark-circle-outline'} size={22} color={read ? palette.success : palette.muted} />
+            <View className="flex-row items-center gap-1.5">
+              <View className={`h-2 w-2 shrink-0 rounded-full ${read ? 'bg-edge' : 'bg-cobalt'}`} />
+              <Text numberOfLines={1} className="flex-1 text-xs font-bold text-ink">{article.feed.name}</Text>
+            </View>
+            <Text numberOfLines={2} className={`mt-1.5 text-item-title font-semibold ${read ? 'text-copy' : 'text-ink'}`}>
+              {article.title}
+            </Text>
+            {article.summary !== '' && (
+              <Text numberOfLines={3} className="mt-1 text-sm leading-5 text-copy">{article.summary}</Text>
+            )}
           </Pressable>
-        )}
+          <View className="mt-1 flex-row items-center justify-between gap-2">
+            <View className="flex-row flex-wrap items-center gap-x-2 gap-y-1">
+              <Text className="text-xs text-muted">{relativeDate(article.timestamp)}</Text>
+              {read && <Text className="text-xs font-medium text-success">Lu</Text>}
+            </View>
+            {onToggleRead && (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={read ? `Marquer « ${article.title} » comme non lu` : `Marquer « ${article.title} » comme lu`}
+                onPress={onToggleRead}
+                className="-my-2 h-11 w-11 items-center justify-center rounded-lg border border-transparent active:bg-pressed focus:border-ink web:focus-visible:border-ink"
+              >
+                <Ionicons name={read ? 'checkmark-circle' : 'checkmark-circle-outline'} size={22} color={read ? palette.success : palette.muted} />
+              </Pressable>
+            )}
+          </View>
+        </View>
       </View>
     </MotiView>
   );

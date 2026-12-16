@@ -171,7 +171,7 @@ export default function StreamingScreen() {
   const { genres, details, loadDetails } = useStreamingMetadata(tmdbKey);
   const [type, setType] = useState<MediaType>('movie');
   const [platform, setPlatform] = useState<Platform>(platforms[0]);
-  const [period, setPeriod] = useState<Period>(periods[2]);
+  const [period, setPeriod] = useState<Period>(periods[0]);
 
   return (
     <SafeAreaView edges={['left', 'right']} className="flex-1 bg-canvas">
