@@ -2,7 +2,7 @@
   {
     "sport": "Foot",
     "time": "13:20",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-17",
     "startAt": "2026-12-17T13:20:00+01:00",
     "endAt": "2026-12-17T14:50:00+01:00",
@@ -116,17 +116,6 @@
     "date": "2026-12-17",
     "startAt": "2026-12-17T20:55:00+01:00",
     "endAt": "2026-12-17T22:55:00+01:00",
-    "title": "Lugano – Saint-Trond",
-    "competition": "UEFA Europa Conference League",
-    "channel": "Canal+ Live 12"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:55",
-    "status": "Direct",
-    "date": "2026-12-17",
-    "startAt": "2026-12-17T20:55:00+01:00",
-    "endAt": "2026-12-17T22:55:00+01:00",
     "title": "Nordsjaelland – KuPS",
     "competition": "UEFA Europa Conference League",
     "channel": "Canal+ Live 13"
@@ -192,7 +181,7 @@
     "status": "Direct",
     "date": "2026-12-17",
     "startAt": "2026-12-17T21:00:00+01:00",
-    "endAt": "2026-12-17T23:01:00+01:00",
+    "endAt": "2026-12-17T23:00:00+01:00",
     "title": "Multiplex",
     "competition": "UEFA Europa Conference League",
     "channel": "Canal+ Sport 360"
