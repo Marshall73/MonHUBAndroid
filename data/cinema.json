@@ -5,10 +5,10 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "times": [
       "14:00",
-      "15:50",
       "17:00",
       "19:00",
-      "20:00"
+      "20:00",
+      "20:35"
     ],
     "link": "https://lestoilesdulac.com/films/269068-avengers-doomsday/",
     "duration": "2h 31min",
@@ -23,9 +23,9 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "times": [
       "14:00",
-      "17:00",
-      "19:00",
-      "21:10"
+      "16:00",
+      "19:05",
+      "20:30"
     ],
     "link": "https://lestoilesdulac.com/films/324508-dune-troisieme-partie/",
     "duration": "2h 31min",
@@ -40,9 +40,9 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "times": [
       "14:00",
-      "16:35",
+      "17:10",
       "18:00",
-      "20:40"
+      "20:45"
     ],
     "link": "https://lestoilesdulac.com/films/1000018371-changer-leau-des-fleurs/",
     "duration": "2h 18min",
@@ -53,27 +53,13 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Wildwood : La Prophétie de la forêt",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
-    "times": [
-      "20:20"
-    ],
-    "link": "https://lestoilesdulac.com/films/296439-wildwood-la-prophetie-de-la-foret/",
-    "duration": "2h 12min",
-    "genre": "Animation, Aventure, Fantastique, Famille",
-    "director": "Travis Knight",
-    "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali",
-    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Astérix - Le Royaume de Nubie",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "times": [
       "14:00",
-      "16:10",
-      "19:25",
-      "19:40"
+      "15:50",
+      "17:40",
+      "21:10"
     ],
     "link": "https://lestoilesdulac.com/films/313265-asterix-le-royaume-de-nubie/",
     "duration": "1h 26min",
@@ -88,8 +74,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
     "times": [
       "14:00",
-      "16:15",
-      "17:55"
+      "19:30"
     ],
     "link": "https://lestoilesdulac.com/films/1000038378-claude/",
     "duration": "1h 30min",
@@ -117,10 +102,9 @@
     "title": "Billie, à la croisée des mondes",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "times": [
-      "10:00",
       "14:00",
-      "16:50",
-      "18:10"
+      "16:45",
+      "19:00"
     ],
     "link": "https://lestoilesdulac.com/films/312529-billie-a-la-croisee-des-mondes/",
     "duration": "1h 46min",
@@ -135,6 +119,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
     "times": [
       "14:00",
+      "17:00",
       "21:50"
     ],
     "link": "https://lestoilesdulac.com/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/",
@@ -150,7 +135,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "times": [
       "14:00",
-      "20:00"
+      "17:20"
     ],
     "link": "https://lestoilesdulac.com/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/",
     "duration": "2h 38min",
@@ -164,8 +149,7 @@
     "title": "Jupiter",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
     "times": [
-      "16:05",
-      "21:50"
+      "16:15"
     ],
     "link": "https://lestoilesdulac.com/films/1000022995-jupiter/",
     "duration": "1h 27min",
