@@ -1,15 +1,67 @@
 [
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Angry Birds - La grande envolée",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
+    "times": [
+      "11:00",
+      "14:00",
+      "16:40",
+      "18:15"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000004507-angry-birds-la-grande-envolee/",
+    "duration": "1h 38min",
+    "genre": "Animation, Famille, Comédie, Aventure",
+    "director": "John Rice",
+    "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
+    "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "I Play Rocky",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+    "times": [
+      "14:00",
+      "15:50",
+      "20:25",
+      "21:30"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000002678-i-play-rocky/",
+    "duration": "2h 8min",
+    "genre": "Biopic",
+    "director": "Peter Farrelly",
+    "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
+    "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa. Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
+    "times": [
+      "11:00",
+      "14:00",
+      "16:10",
+      "19:05",
+      "21:30"
+    ],
+    "link": "https://lestoilesdulac.com/films/274111-jumanji-bienvenue-dans-notre-monde/",
+    "duration": "2h 1min",
+    "genre": "Aventure, Comédie, Action",
+    "director": "Jake Kasdan",
+    "cast": "Dwayne Johnson, Jack Black, Karen Gillan",
+    "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Avengers: Doomsday",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "times": [
       "10:50",
       "14:00",
-      "15:50",
-      "19:00",
-      "20:00",
-      "20:45"
+      "16:00",
+      "17:15",
+      "18:55",
+      "20:30"
     ],
     "link": "https://lestoilesdulac.com/films/269068-avengers-doomsday/",
     "duration": "2h 31min",
@@ -23,11 +75,11 @@
     "title": "Dune : Troisième partie",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "times": [
-      "11:00",
+      "10:50",
       "14:00",
-      "16:35",
-      "18:55",
-      "21:10"
+      "16:50",
+      "18:40",
+      "20:30"
     ],
     "link": "https://lestoilesdulac.com/films/324508-dune-troisieme-partie/",
     "duration": "2h 31min",
@@ -41,8 +93,7 @@
     "title": "Léo, le chant des océans",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/97/66/97666bf650063193c0d28528d50df967.jpg",
     "times": [
-      "11:00",
-      "16:30"
+      "16:25"
     ],
     "link": "https://lestoilesdulac.com/films/275256-leo-le-chant-des-oceans/",
     "duration": "1h 31min",
@@ -58,9 +109,9 @@
     "times": [
       "11:00",
       "14:00",
-      "17:10",
-      "18:20",
-      "21:00"
+      "16:20",
+      "18:30",
+      "21:05"
     ],
     "link": "https://lestoilesdulac.com/films/1000018371-changer-leau-des-fleurs/",
     "duration": "2h 18min",
@@ -71,27 +122,10 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Le Chat chapeauté",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
-    "times": [
-      "11:00",
-      "14:00"
-    ],
-    "link": "https://lestoilesdulac.com/films/204864-le-chat-chapeaute/",
-    "duration": "1h 47min",
-    "genre": "Animation, Aventure, Comédie",
-    "director": "Alessandro Carloni, Erica Rivinoja",
-    "cast": "Ahmed Sylla, Xochitl Gomez, Matt Berry",
-    "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Wildwood : La Prophétie de la forêt",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
     "times": [
-      "14:00",
-      "17:00",
-      "18:30"
+      "11:00"
     ],
     "link": "https://lestoilesdulac.com/films/296439-wildwood-la-prophetie-de-la-foret/",
     "duration": "2h 12min",
@@ -106,10 +140,9 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "times": [
       "11:00",
-      "14:00",
-      "16:30",
-      "19:25",
-      "21:00"
+      "13:55",
+      "20:10",
+      "21:55"
     ],
     "link": "https://lestoilesdulac.com/films/313265-asterix-le-royaume-de-nubie/",
     "duration": "1h 26min",
@@ -123,7 +156,7 @@
     "title": "Claude",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
     "times": [
-      "21:45"
+      "22:00"
     ],
     "link": "https://lestoilesdulac.com/films/1000038378-claude/",
     "duration": "1h 30min",
@@ -139,8 +172,7 @@
     "times": [
       "11:00",
       "14:00",
-      "16:10",
-      "19:30"
+      "18:15"
     ],
     "link": "https://lestoilesdulac.com/films/312529-billie-a-la-croisee-des-mondes/",
     "duration": "1h 46min",
@@ -148,49 +180,5 @@
     "director": "Fawn Veerasunthorn, Jason Hand",
     "cast": "Chloé Jouannet, Valérie Siclay, Jodie Foster",
     "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-    "times": [
-      "21:40"
-    ],
-    "link": "https://lestoilesdulac.com/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/",
-    "duration": "1h 46min",
-    "genre": "Comédie",
-    "director": "John Hamburg",
-    "cast": "Robert De Niro, Ben Stiller, Ariana Grande",
-    "synopsis": ""
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-    "times": [
-      "10:50",
-      "14:00",
-      "16:55"
-    ],
-    "link": "https://lestoilesdulac.com/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/",
-    "duration": "2h 38min",
-    "genre": "Action, Aventure, Drame, Science fiction",
-    "director": "Francis Lawrence",
-    "cast": "Joseph Zada, Whitney Peak, Mckenna Grace",
-    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Jupiter",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
-    "times": [
-      "21:55"
-    ],
-    "link": "https://lestoilesdulac.com/films/1000022995-jupiter/",
-    "duration": "1h 27min",
-    "genre": "Thriller, Drame",
-    "director": "Alexandre Smia",
-    "cast": "Denis Ménochet, André Dussollier, Reda Kateb",
-    "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
   }
 ]
