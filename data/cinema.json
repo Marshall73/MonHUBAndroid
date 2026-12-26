@@ -4,8 +4,9 @@
     "title": "Angry Birds - La grande envolée",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "times": [
+      "11:00",
       "14:00",
-      "16:40",
+      "16:35",
       "18:15"
     ],
     "link": "https://lestoilesdulac.com/films/1000004507-angry-birds-la-grande-envolee/",
@@ -21,7 +22,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "times": [
       "14:00",
-      "16:00",
+      "15:50",
       "20:15",
       "21:30"
     ],
@@ -37,10 +38,11 @@
     "title": "Jumanji : Bienvenue dans notre monde",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
     "times": [
+      "11:00",
       "14:00",
       "16:10",
-      "19:05",
-      "21:30"
+      "19:10",
+      "21:35"
     ],
     "link": "https://lestoilesdulac.com/films/274111-jumanji-bienvenue-dans-notre-monde/",
     "duration": "2h 1min",
@@ -54,6 +56,7 @@
     "title": "Avengers: Doomsday",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "times": [
+      "10:50",
       "14:00",
       "16:00",
       "17:15",
@@ -72,9 +75,10 @@
     "title": "Dune : Troisième partie",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "times": [
+      "10:50",
       "14:00",
       "16:50",
-      "18:40",
+      "18:35",
       "21:05"
     ],
     "link": "https://lestoilesdulac.com/films/324508-dune-troisieme-partie/",
@@ -86,13 +90,28 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Léo, le chant des océans",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/97/66/97666bf650063193c0d28528d50df967.jpg",
+    "times": [
+      "11:00"
+    ],
+    "link": "https://lestoilesdulac.com/films/275256-leo-le-chant-des-oceans/",
+    "duration": "1h 31min",
+    "genre": "Animation, Famille",
+    "director": "Reza Memari",
+    "cast": "Flemming Stein, Philipp Reinheimer, Arthur Dubois",
+    "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Changer l'eau des fleurs",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "times": [
+      "11:00",
       "14:00",
       "16:20",
       "18:30",
-      "21:20"
+      "21:30"
     ],
     "link": "https://lestoilesdulac.com/films/1000018371-changer-leau-des-fleurs/",
     "duration": "2h 18min",
@@ -100,6 +119,20 @@
     "director": "Jean-Pierre Jeunet",
     "cast": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Wildwood : La Prophétie de la forêt",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
+    "times": [
+      "11:00"
+    ],
+    "link": "https://lestoilesdulac.com/films/296439-wildwood-la-prophetie-de-la-foret/",
+    "duration": "2h 12min",
+    "genre": "Animation, Aventure, Fantastique, Famille",
+    "director": "Travis Knight",
+    "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali",
+    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
@@ -136,8 +169,9 @@
     "title": "Billie, à la croisée des mondes",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "times": [
+      "11:00",
       "14:00",
-      "18:30"
+      "18:15"
     ],
     "link": "https://lestoilesdulac.com/films/312529-billie-a-la-croisee-des-mondes/",
     "duration": "1h 46min",
@@ -151,7 +185,7 @@
     "title": "Hunger Games : Lever de soleil sur la moisson",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "times": [
-      "20:40"
+      "20:30"
     ],
     "link": "https://lestoilesdulac.com/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/",
     "duration": "2h 38min",
