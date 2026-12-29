@@ -2,7 +2,7 @@
   {
     "sport": "Foot",
     "time": "13:30",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-29",
     "startAt": "2026-12-29T13:30:00+01:00",
     "endAt": "2026-12-29T15:00:00+01:00",
@@ -13,7 +13,7 @@
   {
     "sport": "Foot",
     "time": "15:00",
-    "status": "Direct",
+    "status": "Terminé",
     "date": "2026-12-29",
     "startAt": "2026-12-29T15:00:00+01:00",
     "endAt": "2026-12-29T16:30:00+01:00",
@@ -23,11 +23,11 @@
   },
   {
     "sport": "Foot",
-    "time": "20:25",
+    "time": "20:24",
     "status": "Direct",
     "date": "2026-12-29",
-    "startAt": "2026-12-29T20:25:00+01:00",
-    "endAt": "2026-12-29T22:28:00+01:00",
+    "startAt": "2026-12-29T20:24:00+01:00",
+    "endAt": "2026-12-29T22:31:00+01:00",
     "title": "Tottenham – Brighton & Hove Albion",
     "competition": "Premier League",
     "channel": "Canal+ Sport 360"
