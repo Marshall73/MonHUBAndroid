@@ -1,23 +1,67 @@
 [
   {
     "sport": "Foot",
-    "time": "18:55",
+    "time": "13:30",
     "status": "Direct",
-    "date": "2026-12-28",
-    "startAt": "2026-12-28T18:55:00+01:00",
-    "endAt": "2026-12-28T21:00:00+01:00",
-    "title": "Maritimo – Sporting Braga",
-    "competition": "Liga Portugal",
-    "channel": "beIN SPORTS MAX 4"
+    "date": "2026-12-29",
+    "startAt": "2026-12-29T13:30:00+01:00",
+    "endAt": "2026-12-29T15:00:00+01:00",
+    "title": "Course dames",
+    "competition": "Coupe du monde",
+    "channel": "L'Equipe"
+  },
+  {
+    "sport": "Foot",
+    "time": "15:00",
+    "status": "Direct",
+    "date": "2026-12-29",
+    "startAt": "2026-12-29T15:00:00+01:00",
+    "endAt": "2026-12-29T16:30:00+01:00",
+    "title": "Course messieurs",
+    "competition": "Coupe du monde",
+    "channel": "L'Equipe"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:25",
+    "status": "Direct",
+    "date": "2026-12-29",
+    "startAt": "2026-12-29T20:25:00+01:00",
+    "endAt": "2026-12-29T22:28:00+01:00",
+    "title": "Tottenham – Brighton & Hove Albion",
+    "competition": "Premier League",
+    "channel": "Canal+ Sport 360"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:25",
+    "status": "Direct",
+    "date": "2026-12-29",
+    "startAt": "2026-12-29T20:25:00+01:00",
+    "endAt": "2026-12-29T22:25:00+01:00",
+    "title": "Hull City – Leeds",
+    "competition": "Premier League",
+    "channel": "Canal+ Live 2"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:10",
+    "status": "Direct",
+    "date": "2026-12-29",
+    "startAt": "2026-12-29T21:10:00+01:00",
+    "endAt": "2026-12-29T23:10:00+01:00",
+    "title": "Everton – Manchester City",
+    "competition": "Premier League",
+    "channel": "Canal+ Foot"
   },
   {
     "sport": "Foot",
     "time": "21:45",
     "status": "Direct",
-    "date": "2026-12-28",
-    "startAt": "2026-12-28T21:45:00+01:00",
-    "endAt": "2026-12-28T23:45:00+01:00",
-    "title": "FC Porto – Nacional Madeira",
+    "date": "2026-12-29",
+    "startAt": "2026-12-29T21:45:00+01:00",
+    "endAt": "2026-12-29T23:45:00+01:00",
+    "title": "Benfica Lisbonne – Sporting Club Portugal",
     "competition": "Liga Portugal",
     "channel": "beIN SPORTS 1"
   }
