@@ -1,34 +1,12 @@
 [
   {
     "sport": "Foot",
-    "time": "13:30",
-    "status": "Terminé",
-    "date": "2026-12-29",
-    "startAt": "2026-12-29T13:30:00+01:00",
-    "endAt": "2026-12-29T15:00:00+01:00",
-    "title": "Course dames",
-    "competition": "Coupe du monde",
-    "channel": "L'Equipe"
-  },
-  {
-    "sport": "Foot",
-    "time": "15:00",
-    "status": "Terminé",
-    "date": "2026-12-29",
-    "startAt": "2026-12-29T15:00:00+01:00",
-    "endAt": "2026-12-29T16:30:00+01:00",
-    "title": "Course messieurs",
-    "competition": "Coupe du monde",
-    "channel": "L'Equipe"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:24",
+    "time": "20:25",
     "status": "Direct",
-    "date": "2026-12-29",
-    "startAt": "2026-12-29T20:24:00+01:00",
-    "endAt": "2026-12-29T22:31:00+01:00",
-    "title": "Tottenham – Brighton & Hove Albion",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T20:25:00+01:00",
+    "endAt": "2026-12-30T22:27:00+01:00",
+    "title": "Fulham – Arsenal",
     "competition": "Premier League",
     "channel": "Canal+ Sport 360"
   },
@@ -36,10 +14,65 @@
     "sport": "Foot",
     "time": "20:25",
     "status": "Direct",
-    "date": "2026-12-29",
-    "startAt": "2026-12-29T20:25:00+01:00",
-    "endAt": "2026-12-29T22:25:00+01:00",
-    "title": "Hull City – Leeds",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T20:25:00+01:00",
+    "endAt": "2026-12-30T22:25:00+01:00",
+    "title": "Manchester United – Sunderland",
+    "competition": "Premier League",
+    "channel": "Canal+ Live 3"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:25",
+    "status": "Direct",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T20:25:00+01:00",
+    "endAt": "2026-12-30T22:25:00+01:00",
+    "title": "Crystal Palace – Bournemouth",
+    "competition": "Premier League",
+    "channel": "Canal+ Live 6"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:25",
+    "status": "Direct",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T20:25:00+01:00",
+    "endAt": "2026-12-30T22:25:00+01:00",
+    "title": "Newcastle – Nottingham Forest",
+    "competition": "Premier League",
+    "channel": "Canal+ Live 5"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:25",
+    "status": "Direct",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T20:25:00+01:00",
+    "endAt": "2026-12-30T22:25:00+01:00",
+    "title": "Coventry – Brentford",
+    "competition": "Premier League",
+    "channel": "Canal+ Live 7"
+  },
+  {
+    "sport": "Foot",
+    "time": "20:29",
+    "status": "Direct",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T20:29:00+01:00",
+    "endAt": "2026-12-30T23:33:00+01:00",
+    "title": "The Multiplex",
+    "competition": "Premier League",
+    "channel": "Canal+ Foot"
+  },
+  {
+    "sport": "Foot",
+    "time": "21:10",
+    "status": "Direct",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T21:10:00+01:00",
+    "endAt": "2026-12-30T23:10:00+01:00",
+    "title": "Aston Villa – Liverpool",
     "competition": "Premier League",
     "channel": "Canal+ Live 2"
   },
@@ -47,22 +80,11 @@
     "sport": "Foot",
     "time": "21:10",
     "status": "Direct",
-    "date": "2026-12-29",
-    "startAt": "2026-12-29T21:10:00+01:00",
-    "endAt": "2026-12-29T23:10:00+01:00",
-    "title": "Everton – Manchester City",
+    "date": "2026-12-30",
+    "startAt": "2026-12-30T21:10:00+01:00",
+    "endAt": "2026-12-30T23:10:00+01:00",
+    "title": "Ipswich Town – Chelsea",
     "competition": "Premier League",
-    "channel": "Canal+ Foot"
-  },
-  {
-    "sport": "Foot",
-    "time": "21:45",
-    "status": "Direct",
-    "date": "2026-12-29",
-    "startAt": "2026-12-29T21:45:00+01:00",
-    "endAt": "2026-12-29T23:45:00+01:00",
-    "title": "Benfica Lisbonne – Sporting Club Portugal",
-    "competition": "Liga Portugal",
-    "channel": "beIN SPORTS 1"
+    "channel": "Canal+ Live 4"
   }
 ]
