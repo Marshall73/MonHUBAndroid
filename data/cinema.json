@@ -1,13 +1,46 @@
 [
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "Avis de tempête",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
+    "times": [
+      "11:00",
+      "16:10",
+      "18:45",
+      "21:50"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000031926-avis-de-tempete/",
+    "duration": "1h 31min",
+    "genre": "Comédie",
+    "director": "Ludovic Bernard",
+    "cast": "Christian Clavier, Elsa Zylberstein, Maxime Gasteuil",
+    "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée."
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
+    "title": "L’Homme qui s’envola",
+    "poster": "https://all.web.img.acsta.net/r_2500_x/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
+    "times": [
+      "11:00",
+      "13:50",
+      "16:50",
+      "22:00"
+    ],
+    "link": "https://lestoilesdulac.com/films/1000036227-lhomme-qui-senvola/",
+    "duration": "1h 37min",
+    "genre": "Thriller",
+    "director": "Olivier Ducray",
+    "cast": "Yvan Attal, Charlotte Gainsbourg, Pierre Deladonchamps",
+    "synopsis": "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise. À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
+  },
+  {
+    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Angry Birds - La grande envolée",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
     "times": [
-      "11:00",
       "14:00",
-      "16:35",
-      "18:15"
+      "16:00",
+      "17:40"
     ],
     "link": "https://lestoilesdulac.com/films/1000004507-angry-birds-la-grande-envolee/",
     "duration": "1h 38min",
@@ -21,10 +54,10 @@
     "title": "I Play Rocky",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "times": [
-      "14:00",
-      "15:45",
-      "20:15",
-      "21:30"
+      "15:50",
+      "18:05",
+      "19:35",
+      "21:35"
     ],
     "link": "https://lestoilesdulac.com/films/1000002678-i-play-rocky/",
     "duration": "2h 8min",
@@ -40,9 +73,9 @@
     "times": [
       "11:00",
       "14:00",
-      "16:10",
-      "19:05",
-      "21:35"
+      "16:30",
+      "19:20",
+      "21:40"
     ],
     "link": "https://lestoilesdulac.com/films/274111-jumanji-bienvenue-dans-notre-monde/",
     "duration": "2h 1min",
@@ -56,12 +89,10 @@
     "title": "Avengers: Doomsday",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "times": [
-      "10:50",
-      "14:00",
-      "16:00",
-      "17:15",
-      "18:55",
-      "20:30"
+      "13:50",
+      "16:40",
+      "18:20",
+      "20:45"
     ],
     "link": "https://lestoilesdulac.com/films/269068-avengers-doomsday/",
     "duration": "2h 31min",
@@ -76,10 +107,10 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
     "times": [
       "10:50",
-      "14:00",
-      "16:50",
-      "18:30",
-      "21:05"
+      "13:50",
+      "16:30",
+      "19:00",
+      "20:40"
     ],
     "link": "https://lestoilesdulac.com/films/324508-dune-troisieme-partie/",
     "duration": "2h 31min",
@@ -90,28 +121,12 @@
   },
   {
     "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Léo, le chant des océans",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/97/66/97666bf650063193c0d28528d50df967.jpg",
-    "times": [
-      "11:00"
-    ],
-    "link": "https://lestoilesdulac.com/films/275256-leo-le-chant-des-oceans/",
-    "duration": "1h 31min",
-    "genre": "Animation, Famille",
-    "director": "Reza Memari",
-    "cast": "Flemming Stein, Philipp Reinheimer, Arthur Dubois",
-    "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans."
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
     "title": "Changer l'eau des fleurs",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
     "times": [
-      "11:00",
-      "14:00",
-      "16:20",
-      "18:30",
-      "21:20"
+      "13:50",
+      "18:00",
+      "20:35"
     ],
     "link": "https://lestoilesdulac.com/films/1000018371-changer-leau-des-fleurs/",
     "duration": "2h 18min",
@@ -139,9 +154,10 @@
     "title": "Astérix - Le Royaume de Nubie",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
     "times": [
+      "11:00",
       "14:00",
-      "16:25",
-      "19:40"
+      "15:50",
+      "19:45"
     ],
     "link": "https://lestoilesdulac.com/films/313265-asterix-le-royaume-de-nubie/",
     "duration": "1h 26min",
@@ -155,7 +171,7 @@
     "title": "Claude",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
     "times": [
-      "22:00"
+      "21:25"
     ],
     "link": "https://lestoilesdulac.com/films/1000038378-claude/",
     "duration": "1h 30min",
@@ -170,8 +186,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
     "times": [
       "11:00",
-      "14:00",
-      "18:15"
+      "14:00"
     ],
     "link": "https://lestoilesdulac.com/films/312529-billie-a-la-croisee-des-mondes/",
     "duration": "1h 46min",
@@ -185,7 +200,7 @@
     "title": "Hunger Games : Lever de soleil sur la moisson",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
     "times": [
-      "20:30"
+      "10:50"
     ],
     "link": "https://lestoilesdulac.com/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/",
     "duration": "2h 38min",
