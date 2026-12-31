@@ -5,8 +5,8 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
     "times": [
       "11:00",
-      "16:10",
-      "18:45",
+      "16:15",
+      "19:45",
       "21:50"
     ],
     "link": "https://lestoilesdulac.com/films/1000031926-avis-de-tempete/",
@@ -23,7 +23,7 @@
     "times": [
       "11:00",
       "13:50",
-      "16:50",
+      "16:55",
       "22:00"
     ],
     "link": "https://lestoilesdulac.com/films/1000036227-lhomme-qui-senvola/",
@@ -55,7 +55,7 @@
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
     "times": [
       "15:50",
-      "18:05",
+      "18:10",
       "19:35",
       "21:35"
     ],
@@ -89,9 +89,10 @@
     "title": "Avengers: Doomsday",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
     "times": [
+      "10:50",
       "13:50",
       "16:40",
-      "18:20",
+      "18:15",
       "20:45"
     ],
     "link": "https://lestoilesdulac.com/films/269068-avengers-doomsday/",
@@ -157,7 +158,7 @@
       "11:00",
       "14:00",
       "15:50",
-      "19:45"
+      "18:50"
     ],
     "link": "https://lestoilesdulac.com/films/313265-asterix-le-royaume-de-nubie/",
     "duration": "1h 26min",
@@ -171,7 +172,7 @@
     "title": "Claude",
     "poster": "https://all.web.img.acsta.net/r_2500_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
     "times": [
-      "21:25"
+      "21:15"
     ],
     "link": "https://lestoilesdulac.com/films/1000038378-claude/",
     "duration": "1h 30min",
@@ -194,19 +195,5 @@
     "director": "Fawn Veerasunthorn, Jason Hand",
     "cast": "Chloé Jouannet, Valérie Siclay, Jodie Foster",
     "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-  },
-  {
-    "cinema": "Les Toiles du Lac - Aix-les-Bains",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "poster": "https://all.web.img.acsta.net/r_2500_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-    "times": [
-      "10:50"
-    ],
-    "link": "https://lestoilesdulac.com/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/",
-    "duration": "2h 38min",
-    "genre": "Action, Aventure, Drame, Science fiction",
-    "director": "Francis Lawrence",
-    "cast": "Joseph Zada, Whitney Peak, Mckenna Grace",
-    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
   }
 ]
