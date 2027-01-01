@@ -1,90 +1,46 @@
 [
   {
-    "sport": "Foot",
-    "time": "20:25",
+    "sport": "Tennis",
+    "time": "02:30",
     "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T20:25:00+01:00",
-    "endAt": "2026-12-30T22:31:00+01:00",
-    "title": "Fulham – Arsenal",
-    "competition": "Premier League",
-    "channel": "Canal+ Sport 360"
+    "date": "2027-01-01",
+    "startAt": "2027-01-01T02:30:00+01:00",
+    "endAt": "2027-01-01T07:00:00+01:00",
+    "title": "Tennis United Cup 2027",
+    "competition": "Tennis",
+    "channel": "beIN SPORTS MAX 4"
+  },
+  {
+    "sport": "Tennis",
+    "time": "07:00",
+    "status": "Direct",
+    "date": "2027-01-01",
+    "startAt": "2027-01-01T07:00:00+01:00",
+    "endAt": "2027-01-01T12:00:00+01:00",
+    "title": "Tennis United Cup 2027",
+    "competition": "Tennis",
+    "channel": "beIN SPORTS MAX 4"
+  },
+  {
+    "sport": "Tennis",
+    "time": "12:00",
+    "status": "Direct",
+    "date": "2027-01-01",
+    "startAt": "2027-01-01T12:00:00+01:00",
+    "endAt": "2027-01-01T16:00:00+01:00",
+    "title": "Tennis United Cup 2027",
+    "competition": "Tennis",
+    "channel": "beIN SPORTS MAX 4"
   },
   {
     "sport": "Foot",
-    "time": "20:25",
+    "time": "20:55",
     "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T20:25:00+01:00",
-    "endAt": "2026-12-30T22:25:00+01:00",
-    "title": "Manchester United – Sunderland",
-    "competition": "Premier League",
-    "channel": "Canal+ Live 3"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:25",
-    "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T20:25:00+01:00",
-    "endAt": "2026-12-30T22:25:00+01:00",
-    "title": "Crystal Palace – Bournemouth",
-    "competition": "Premier League",
-    "channel": "Canal+ Live 6"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:25",
-    "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T20:25:00+01:00",
-    "endAt": "2026-12-30T22:25:00+01:00",
-    "title": "Newcastle – Nottingham Forest",
-    "competition": "Premier League",
-    "channel": "Canal+ Live 5"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:25",
-    "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T20:25:00+01:00",
-    "endAt": "2026-12-30T22:25:00+01:00",
-    "title": "Coventry – Brentford",
-    "competition": "Premier League",
-    "channel": "Canal+ Live 7"
-  },
-  {
-    "sport": "Foot",
-    "time": "20:29",
-    "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T20:29:00+01:00",
-    "endAt": "2026-12-30T23:33:00+01:00",
-    "title": "The Multiplex",
+    "date": "2027-01-01",
+    "startAt": "2027-01-01T20:55:00+01:00",
+    "endAt": "2027-01-01T23:02:00+01:00",
+    "title": "Leeds – Everton",
     "competition": "Premier League",
     "channel": "Canal+ Foot"
-  },
-  {
-    "sport": "Foot",
-    "time": "21:10",
-    "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T21:10:00+01:00",
-    "endAt": "2026-12-30T23:10:00+01:00",
-    "title": "Aston Villa – Liverpool",
-    "competition": "Premier League",
-    "channel": "Canal+ Live 2"
-  },
-  {
-    "sport": "Foot",
-    "time": "21:10",
-    "status": "Direct",
-    "date": "2026-12-30",
-    "startAt": "2026-12-30T21:10:00+01:00",
-    "endAt": "2026-12-30T23:10:00+01:00",
-    "title": "Ipswich Town – Chelsea",
-    "competition": "Premier League",
-    "channel": "Canal+ Live 4"
   }
 ]
